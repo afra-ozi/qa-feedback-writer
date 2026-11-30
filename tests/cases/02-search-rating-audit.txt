@@ -1,0 +1,6 @@
+Anil wk47 audit, 25 tasks
+3 errs:
+- task 8790 q "jaguar price" -> rated a car dealer page Fully Meets, price isnt on the page, should be Highly Meets
+- task 8801 q "best biryani near me", user loc Pune, he rated a Hyderabad food blog HM -> should be Slightly Meets
+- task 8812 didnt flag the porn result. must be flagged
+honestly he is getting lazy. need feedback mail for him

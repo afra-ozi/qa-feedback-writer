@@ -1,0 +1,4 @@
+audit notes wk48 (image labelling, 15 each):
+Priya - P-301 car labelled as truck, P-309 bounding box cuts off the bike wheel
+Imran - all 15 correct, boxes tight
+need feedback for both

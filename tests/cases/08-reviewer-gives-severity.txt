@@ -1,0 +1,4 @@
+Neha search ads batch 3 - 20 tasks checked
+AD-55 rated ad relevant but ad is for a different city -> not relevant (major)
+AD-61 forgot to fill comment box (minor)
+write it up

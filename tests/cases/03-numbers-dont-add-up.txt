@@ -1,0 +1,3 @@
+QA notes Fatima, transcription batch B7. checked 30 files, errors in 5 files, accuracy 90%.
+F-07 speaker labels swapped, F-12 missed [inaudible] tag, F-19 F-20 F-28 timestamps off by >1s
+make the coaching note

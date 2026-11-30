@@ -1,0 +1,6 @@
+rohit batch 14 audit - 40 checked
+T-1032 label galat, neutral diya tha but sarcasm hai to negative hona chahiye
+T-1040, T-1041 same sarcasm miss
+T-1055 PII nahi hataya, customer ka phone no. text me reh gaya
+baaki theek. overall acha kaam but sarcasm pe dhyan de
+pls write his feedback
